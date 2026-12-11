@@ -1,0 +1,22 @@
+[
+  {"text": "I was charged twice for my March subscription. Please refund one payment today, this is urgent. Order #10482", "category": "Billing", "priority": "P1", "sentiment": "Frustrated", "team": "Payments team"},
+  {"text": "The app crashes on launch since the latest update and I can't access my dashboard at all.", "category": "Bug report", "priority": "P2", "sentiment": "Frustrated", "team": "Engineering team"},
+  {"text": "How do I update the email address on my account?", "category": "Account", "priority": "P4", "sentiment": "Neutral", "team": "Account support"},
+  {"text": "Just wanted to say your support team was fantastic yesterday, thank you so much!", "category": "Other", "priority": "P4", "sentiment": "Positive", "team": "General support"},
+  {"text": "Our whole checkout is down and customers can't pay. We're losing sales every minute!", "category": "Bug report", "priority": "P1", "sentiment": "Frustrated", "team": "Engineering team"},
+  {"text": "My account has been locked and I have a payment due in an hour. Please unlock it urgently.", "category": "Account", "priority": "P1", "sentiment": "Frustrated", "team": "Account support"},
+  {"text": "Where can I find the opening hours for your downtown branch?", "category": "Other", "priority": "P4", "sentiment": "Neutral", "team": "General support"},
+  {"text": "The PDF export button on the reports page does nothing when clicked.", "category": "Bug report", "priority": "P3", "sentiment": "Neutral", "team": "Engineering team"},
+  {"text": "I received a refund of $15 but I expected $25 for order #33410. Can you check the difference?", "category": "Billing", "priority": "P2", "sentiment": "Neutral", "team": "Payments team"},
+  {"text": "I never received the verification email to activate my new account.", "category": "Account", "priority": "P3", "sentiment": "Neutral", "team": "Account support"},
+  {"text": "Your delivery driver was extremely rude and threw my package at the door. This is unacceptable.", "category": "Other", "priority": "P3", "sentiment": "Frustrated", "team": "General support"},
+  {"text": "There's an unauthorised $250 charge on my card from your platform and I didn't make it!", "category": "Billing", "priority": "P1", "sentiment": "Frustrated", "team": "Payments team"},
+  {"text": "The search bar returns irrelevant results on the Android app, it happens every time.", "category": "Bug report", "priority": "P3", "sentiment": "Neutral", "team": "Engineering team"},
+  {"text": "Please can you change the name on my account to my married name?", "category": "Account", "priority": "P4", "sentiment": "Neutral", "team": "Account support"},
+  {"text": "Do you offer student discounts on the annual plan?", "category": "Other", "priority": "P4", "sentiment": "Neutral", "team": "General support"},
+  {"text": "I love the new dark mode, it looks amazing. Any plans for a custom theme option?", "category": "Other", "priority": "P4", "sentiment": "Positive", "team": "General support"},
+  {"text": "My promo code was rejected at checkout and the error message just says 'undefined'.", "category": "Bug report", "priority": "P3", "sentiment": "Neutral", "team": "Engineering team"},
+  {"text": "My subscription renewed even though I cancelled last week. I want my money back right now.", "category": "Billing", "priority": "P2", "sentiment": "Frustrated", "team": "Payments team"},
+  {"text": "I can't log in. The two-factor code never arrives and I'm locked out of my work tools.", "category": "Account", "priority": "P2", "sentiment": "Frustrated", "team": "Account support"},
+  {"text": "Could you send me a copy of last month's invoice for my records? Order #77120", "category": "Billing", "priority": "P4", "sentiment": "Neutral", "team": "Payments team"}
+]

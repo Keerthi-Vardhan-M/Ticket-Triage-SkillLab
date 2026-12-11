@@ -1,0 +1,10 @@
+{
+  "overall_accuracy": 93.8,
+  "per_field": {
+    "category": 100.0,
+    "priority": 75.0,
+    "sentiment": 100.0,
+    "team": 100.0
+  },
+  "tickets": 20
+}
